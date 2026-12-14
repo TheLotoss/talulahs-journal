@@ -1,6 +1,6 @@
 # Talulah’s Journal · Записи Талулы
 
-[Открыть блокнот](https://thelotoss.github.io/talulahs-journal/)
+[На главную](https://thelotoss.github.io/talulahs-journal/) · [Открыть блокнот](https://thelotoss.github.io/talulahs-journal/journal/)
 
 Интерактивный литературный проект сообщества **Frost Eclipse**.
 
