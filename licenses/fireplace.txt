@@ -1,0 +1,8 @@
+Fireplace by ezwa — Public Domain
+https://soundbible.com/1543-Fireplace.html
+Recording obtained from Blanket
+https://github.com/rafaelmardojai/blanket/blob/master/data/resources/sounds/fireplace.ogg
+https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md
+
+Talulah’s Journal uses an edited 24-second stereo loop with a crossfade,
+low-frequency filtering, softened peaks and adjusted level.
